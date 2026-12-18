@@ -14667,6 +14667,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d958541619a8e941b966ec060d3c4f0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2112000023}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8d958541619a8e941b966ec060d3c4f0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2112000028}
     - targetCorrespondingSourceObject: {fileID: -1781356600409242780, guid: 8d958541619a8e941b966ec060d3c4f0, type: 3}
       insertIndex: -1
       addedObject: {fileID: 70695631}
@@ -18829,6 +18832,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 81817aa3cf270d34684e49c30afde82f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1097063734}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 81817aa3cf270d34684e49c30afde82f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1097063735}
     - targetCorrespondingSourceObject: {fileID: 4495723111191367625, guid: 81817aa3cf270d34684e49c30afde82f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1097063732}
@@ -19087,6 +19093,41 @@ MonoBehaviour:
   - {fileID: 964793905}
   - {fileID: 1236671029}
   - {fileID: 839946609}
+--- !u!114 &1097063735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097063725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272f35a81cd4307468e5a6ad356ba034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CohabitationPNJ
+  manutentionnaire: {fileID: 0}
+  reaction: {fileID: 1097063731}
+  bulle: {fileID: 773763345}
+  texteBulle: {fileID: 815704055}
+  animator: {fileID: 1097063729}
+  activiteParDefaut: "Je v\xE9rifie la nouvelle implantation"
+  calquesDecor:
+    serializedVersion: 2
+    m_Bits: 1
+  distanceVue: 6
+  demiChampVision: 60
+  angleRegarde: 15
+  distanceAnnonce: 4
+  distancePassage: 2
+  distanceContournement: 1.2
+  distanceMinCroisement: 0.45
+  dureeAnnonce: 3
+  dureeRegard: 1.5
+  dureeMerci: 2
+  facteurRalenti: 0.4
+  etat: '-'
+  distanceVisiteur: 0
+  distanceMinObservee: 99
 --- !u!1 &1098169802
 GameObject:
   m_ObjectHideFlags: 0
@@ -22875,6 +22916,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f99a37d49e2661e4399f65a71d2babef, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1344578782}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f99a37d49e2661e4399f65a71d2babef, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1344578784}
     - targetCorrespondingSourceObject: {fileID: -1781356600409242780, guid: f99a37d49e2661e4399f65a71d2babef, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1344578780}
@@ -23087,6 +23131,41 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &1344578784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344578773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272f35a81cd4307468e5a6ad356ba034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CohabitationPNJ
+  manutentionnaire: {fileID: 1344578782}
+  reaction: {fileID: 1344578779}
+  bulle: {fileID: 1945269745}
+  texteBulle: {fileID: 1201600356}
+  animator: {fileID: 1344578777}
+  activiteParDefaut: "Je v\xE9rifie la nouvelle implantation"
+  calquesDecor:
+    serializedVersion: 2
+    m_Bits: 1
+  distanceVue: 6
+  demiChampVision: 60
+  angleRegarde: 15
+  distanceAnnonce: 4
+  distancePassage: 2
+  distanceContournement: 1.2
+  distanceMinCroisement: 0.45
+  dureeAnnonce: 3
+  dureeRegard: 1.5
+  dureeMerci: 2
+  facteurRalenti: 0.4
+  etat: '-'
+  distanceVisiteur: 0
+  distanceMinObservee: 99
 --- !u!4 &1344981557 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -9146598635968803322, guid: 81817aa3cf270d34684e49c30afde82f, type: 3}
@@ -37043,6 +37122,41 @@ NavMeshObstacle:
   m_CarveOnlyStationary: 1
   m_Center: {x: 0, y: 0, z: 0}
   m_TimeToStationary: 0.5
+--- !u!114 &2112000028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854215572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272f35a81cd4307468e5a6ad356ba034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CohabitationPNJ
+  manutentionnaire: {fileID: 2112000023}
+  reaction: {fileID: 854215579}
+  bulle: {fileID: 996747992}
+  texteBulle: {fileID: 654489623}
+  animator: {fileID: 854215577}
+  activiteParDefaut: "Je v\xE9rifie la nouvelle implantation"
+  calquesDecor:
+    serializedVersion: 2
+    m_Bits: 1
+  distanceVue: 6
+  demiChampVision: 60
+  angleRegarde: 15
+  distanceAnnonce: 4
+  distancePassage: 2
+  distanceContournement: 1.2
+  distanceMinCroisement: 0.45
+  dureeAnnonce: 3
+  dureeRegard: 1.5
+  dureeMerci: 2
+  facteurRalenti: 0.4
+  etat: '-'
+  distanceVisiteur: 0
+  distanceMinObservee: 99
 --- !u!1 &2113994276
 GameObject:
   m_ObjectHideFlags: 0

@@ -37,6 +37,10 @@ public class ReactionApproche : MonoBehaviour
     float entreeZone = -1f;                         // instant d'entrée dans la zone ; -1 : visiteur dehors
     bool engage;
 
+    // MODIF séance 3 (Adapter les PNJ) : CohabitationPNJ lit cet état pour laisser
+    // la bulle à la séance 1 pendant l'accueil du visiteur au poste.
+    public bool Engage => engage;
+
     void OnEnable()
     {
         orientationPoste = transform.rotation;      // orientation reprise quand le visiteur s'en va
